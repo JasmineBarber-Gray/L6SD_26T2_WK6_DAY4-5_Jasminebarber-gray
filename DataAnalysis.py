@@ -1,4 +1,5 @@
 import pandas as pd
+import numpy as np
 
 # Load the dataset
 data = pd.read_csv('StudentsPerformance[1].csv')
@@ -36,3 +37,8 @@ print(missing_values)
 duplicate_rows = data.duplicated().sum()
 
 print(f"Number of duplicate rows in the dataset: {duplicate_rows}")
+
+# save the modified dataset to a new CSV file
+data.to_csv('New_StudentsPerformance.csv', index=False)
+
+print("Modified dataset saved to 'New_StudentsPerformance.csv'")
